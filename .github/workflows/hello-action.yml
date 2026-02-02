@@ -1,1 +1,18 @@
+name: My First Action
+
+on: [push, workflow_dispatch]  # Runs on code push or manual button
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest  # Free Linux computer GitHub provides
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4  # Grabs your repo files
+
+      - name: 23f3004102@ds.study.iitm.ac.in  # Your required step name
+        run: echo "Hello from my GitHub Action!"
+
+      - name: List files
+        run: ls -la  # Shows what files are there (just for fun)
 
